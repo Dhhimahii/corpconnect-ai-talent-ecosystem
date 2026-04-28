@@ -1,0 +1,26 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Evaluation artifacts
+evaluation/
+*.csv
+
+# Package lock (optional, remove this line if you want reproducible installs)
+# package-lock.json

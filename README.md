@@ -70,11 +70,6 @@ An AI-driven talent acquisition platform that uses **Google Gemini** and **seman
 └── package.json         # Dependencies and scripts
 ```
 
-## Documentation
-
-- [**SRS.md**](SRS.md) — Software Requirements Specification
-- [**SYNOPSIS.md**](SYNOPSIS.md) — Project Synopsis
-- [**DIAGRAMS.md**](DIAGRAMS.md) — System Architecture & Flow Diagrams
 
 ## Authors
 

@@ -5,10 +5,9 @@ An AI-driven talent acquisition platform that uses **Google Gemini** and **seman
 ## Features
 
 - **AI Resume Analysis** — Semantic matching of resumes against job descriptions using Gemini, returning match scores, gap analysis, and evidence-based reasoning.
-- **Recruiter Dashboard** — Post jobs, view ranked applicants, manage application statuses, and generate AI-drafted outreach emails.
+- **Recruiter Dashboard** — Post jobs, view ranked applicants, and manage application statuses.
 - **Applicant Portal** — Browse jobs, upload resumes (PDF), get instant AI feedback with skill gap analysis.
 - **AI Analytics** — Visual insights into hiring pipeline powered by Gemini.
-- **Email Drafting** — AI-generated, tone-aware candidate outreach emails.
 
 ## Tech Stack
 

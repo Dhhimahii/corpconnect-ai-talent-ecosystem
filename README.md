@@ -73,7 +73,10 @@ An AI-driven talent acquisition platform that uses **Google Gemini** and **seman
 
 ## Authors
 
-Dhruv Patel
+- Dhimahi Patel
+- Suryansh Mani
+- Shubham Khavate
+- Eshan Puradupadhyaye
 
 ## License
 

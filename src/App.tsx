@@ -1,8 +1,3 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
-
 import React, { useState, useEffect } from "react";
 import { 
   Briefcase, 
@@ -39,14 +34,7 @@ import { extractTextFromPDF } from "./lib/pdfUtils";
 import Markdown from "react-markdown";
 import { AIAnalytics } from "./components/AIAnalytics";
 
-declare global {
-  interface Window {
-    aistudio: {
-      hasSelectedApiKey: () => Promise<boolean>;
-      openSelectKey: () => Promise<void>;
-    };
-  }
-}
+
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
